@@ -1,0 +1,54 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Website Design",
+      "price": 169,
+      "category": "Web Development",
+      "description": "Et architecto provident deleniti facere repellat nobis iste. Id facere quia quae dolores dolorem tempore.",
+      "img": "assets/img/course/course-1.webp",
+      "trainer": {
+        "name": "Antonio",
+        "rank": {
+          "followersCounter": 50,
+          "likesCounter": 65
+        },
+        "trainerImg": "assets/img/course/person-m-7.webp"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Search Engine Optimization",
+      "price": 250,
+
+      "category": "Marketing",
+      "description": "Et architecto provident deleniti facere repellat nobis iste. Id facere quia quae dolores dolorem tempore.",
+      "img": "assets/img/course/course-2.webp",
+      "trainer": {
+        "name": "Lana",
+        "rank": {
+          "followersCounter": 35,
+          "likesCounter": 42
+        },
+        "trainerImg": "assets/img/course/person-f-14.webp"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Copywriting",
+      "price": 180,
+
+      "category": "Content",
+      "description": "Et architecto provident deleniti facere repellat nobis iste. Id facere quia quae dolores dolorem tempore.",
+      "img": "assets/img/course/course-2.webp",
+      "trainer": {
+        "name": "Brandon",
+        "rank": {
+          "followersCounter": 20,
+          "likesCounter": 85
+        },
+        "trainerImg": "assets/img/course/person-m-12.webp"
+      }
+    }
+  ]
+}
